@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Do not upload raw dataset files
+data/*.xlsx
+data/*.ods
+
+# Optional: ignore local outputs if you want (comment out if you prefer to upload)
+# dashboard_data.csv
